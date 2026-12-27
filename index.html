@@ -1,215 +1,360 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Milk's Lab — Educational Videos for Kids</title>
-<meta name="description" content="Milk's Lab — original educational videos for kids. Animated with AI, produced with care. Animals-as-numbers, early science, counting and curiosity.">
-<meta property="og:title" content="Milk's Lab">
-<meta property="og:description" content="Original educational videos for kids — animated with AI, produced with care.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milk's Lab — Fun Science. Real Learning.</title>
+<meta name="description" content="Milk's Lab makes science simple, exciting, and kid-friendly. Original educational videos for kids — animated with AI assistance, scripted and approved by a human.">
+<meta property="og:title" content="Milk's Lab — Fun Science. Real Learning.">
+<meta property="og:description" content="Original educational videos for kids. One owner, one channel, 100% original content.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://milkshomeserver.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300c2a8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230e0e13'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='url(%23g)' font-family='system-ui'%3E🥛%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧪%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#e8e8f0;--muted:#9a9aac;--faint:#62626f;
-    --accent:#7c5cff;--accent2:#00c2a8;
-    --bg:#0b0b10;--card:#14141b;--line:#232330;--glow:rgba(124,92,255,.16)
+    --bg:#0a0a16; --bg2:#0e0e20; --card:#151530; --card2:#1b1b3a;
+    --line:#2b2b52; --text:#e8e8f4; --muted:#a0a0c0;
+    --purple:#8b5cf6; --purple2:#a78bfa; --pink:#ec4899; --cyan:#22d3ee; --amber:#fbbf24; --green:#34d399;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
+  *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+  h1,h2,h3,.brand{font-family:'Baloo 2','Inter',system-ui,sans-serif}
+  a{color:var(--purple2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 
-  /* nav */
-  nav{position:sticky;top:0;z-index:50;background:rgba(11,11,16,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;gap:26px;height:58px}
-  .brand{font-weight:800;letter-spacing:-.5px;font-size:17px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent;text-decoration:none;margin-right:auto}
-  nav a.link{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;transition:color .15s}
-  nav a.link:hover{color:#fff}
-  .btn-login{border:1px solid var(--line);border-radius:999px;padding:7px 16px !important;color:#9fe8dc !important}
-  .btn-login:hover{border-color:var(--accent2)}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(10,10,22,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:28px;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.5rem;color:#fff;white-space:nowrap}
+  .brand .flask{font-size:1.7rem}
+  .brand small{display:block;font-family:'Inter';font-size:.6rem;letter-spacing:.35em;color:var(--muted);font-weight:600}
+  .nav-links{display:flex;gap:26px;margin-left:auto;align-items:center}
+  .nav-links a{color:var(--text);font-weight:600;font-size:.95rem}
+  .nav-links a:hover{color:var(--purple2);text-decoration:none}
+  .btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;border:none;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);text-decoration:none}
+  .btn-grad{background:linear-gradient(90deg,var(--purple),var(--pink));color:#fff;box-shadow:0 4px 24px rgba(139,92,246,.35)}
+  .btn-outline{background:transparent;color:var(--purple2);border:2px solid var(--purple)}
+  .btn-outline:hover{background:rgba(139,92,246,.12)}
+  .nav-cta{padding:10px 20px;font-size:.85rem}
 
-  /* hero */
-  header{padding:96px 0 72px;text-align:center;position:relative;overflow:hidden}
-  header::before{content:"";position:absolute;inset:-200px 0 0;background:radial-gradient(600px 320px at 50% 0,var(--glow),transparent 70%);pointer-events:none}
-  .badge{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 16px;font-size:13px;margin-bottom:26px}
-  .badge b{color:var(--accent2);font-weight:600}
-  h1{font-size:clamp(40px,7vw,64px);font-weight:800;letter-spacing:-2px;line-height:1.08;position:relative}
-  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .tagline{color:var(--muted);font-size:19px;margin:18px auto 0;max-width:560px;position:relative}
-  .cta-row{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
-  .btn{display:inline-block;border-radius:999px;padding:13px 30px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s,box-shadow .15s}
-  .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
-  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 30px rgba(124,92,255,.35)}
-  .btn-ghost{border:1px solid var(--line);color:var(--ink);background:var(--card)}
-  .btn-ghost:hover{border-color:var(--accent)}
-  .hero-note{margin-top:16px;font-size:12.5px;color:var(--faint);position:relative}
+  /* HERO */
+  .hero{position:relative;padding:84px 0 64px;background:
+    radial-gradient(900px 420px at 85% 10%,rgba(139,92,246,.22),transparent 60%),
+    radial-gradient(700px 380px at 10% 90%,rgba(236,72,153,.12),transparent 60%),var(--bg)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(139,92,246,.14);border:1px solid var(--purple);color:var(--purple2);border-radius:999px;padding:6px 16px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;margin:22px 0 18px;font-weight:800}
+  .hero h1 .grad{background:linear-gradient(90deg,var(--purple2),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{color:var(--muted);font-size:1.1rem;max-width:34rem;margin-bottom:30px}
+  .hero .actions{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+  .hero .fineprint{color:var(--muted);font-size:.8rem}
+  .hero-art{position:relative;display:flex;align-items:center;justify-content:center;min-height:340px}
+  .orb{position:absolute;border-radius:50%;filter:blur(2px);display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,var(--card2),var(--bg2));border:1px solid var(--line);box-shadow:0 10px 40px rgba(0,0,0,.5)}
+  .orb span{filter:drop-shadow(0 4px 12px rgba(139,92,246,.5))}
+  .orb1{width:170px;height:170px;font-size:4.6rem;transform:translate(-90px,-40px)}
+  .orb2{width:120px;height:120px;font-size:3.2rem;transform:translate(95px,-95px)}
+  .orb3{width:130px;height:130px;font-size:3.4rem;transform:translate(105px,70px)}
+  .orb4{width:96px;height:96px;font-size:2.6rem;transform:translate(-10px,115px)}
+  .spark{position:absolute;color:var(--amber);font-size:1.2rem;animation:twinkle 2.6s infinite}
+  @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
 
-  /* stats */
-  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
-  .stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0}
-  .stat{padding:26px 18px;text-align:center;border-left:1px solid var(--line)}
-  .stat:first-child{border-left:0}
-  .stat .n{font-size:26px;font-weight:800;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .stat .l{color:var(--muted);font-size:13px;margin-top:2px}
+  /* STATS */
+  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+  .stat{padding:26px 12px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:none}
+  .stat b{display:block;font-family:'Baloo 2';font-size:1.9rem;background:linear-gradient(90deg,var(--purple2),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{color:var(--muted);font-size:.85rem}
 
-  /* sections */
+  /* SECTIONS */
   section{padding:72px 0}
-  .eyebrow{color:var(--accent2);font-size:12.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
-  h2{font-size:30px;font-weight:800;letter-spacing:-.5px;margin-bottom:14px}
-  .lead{color:var(--muted);max-width:640px;font-size:16.5px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:34px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:border-color .2s,transform .2s}
-  .card:hover{border-color:#34344a;transform:translateY(-2px)}
-  .card .ico{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;background:rgba(124,92,255,.12);border:1px solid rgba(124,92,255,.25);margin-bottom:16px}
-  .card h3{font-size:17px;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:14.5px}
+  .kicker{color:var(--green);font-weight:700;letter-spacing:.22em;font-size:.75rem;text-transform:uppercase;margin-bottom:10px}
+  h2.title{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;margin-bottom:10px}
+  .sub{color:var(--muted);max-width:44rem;margin-bottom:36px}
+  .grid{display:grid;gap:20px}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-4px);border-color:var(--purple)}
+  .card .ico{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.7rem;background:linear-gradient(135deg,rgba(139,92,246,.25),rgba(236,72,153,.18));border:1px solid var(--line);margin-bottom:16px}
+  .card h3{font-size:1.15rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.92rem}
 
-  /* video */
-  .video-frame{position:relative;aspect-ratio:16/9;width:100%;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:30px;background:#000}
-  .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  /* FOLLOW */
+  .follow-head{display:flex;align-items:center;justify-content:center;gap:18px;margin-bottom:28px}
+  .follow-head .rule{flex:1;height:1px;background:var(--line)}
+  .follow-head h2{font-size:1.15rem;letter-spacing:.25em;text-transform:uppercase;font-weight:700}
+  .social{display:flex;align-items:center;gap:16px}
+  .social .badge{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex-shrink:0}
+  .tt-badge{background:linear-gradient(135deg,#25f4ee,#fe2c55)}
+  .yt-badge{background:linear-gradient(135deg,#ff0000,#c4302b)}
+  .social h3{font-size:1rem;letter-spacing:.12em}
+  .social p{color:var(--muted);font-size:.85rem;margin-bottom:8px}
+  .social .btn{padding:7px 16px;font-size:.78rem}
 
-  /* flow */
-  .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:34px}
-  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;position:relative}
-  .step .num{display:inline-flex;width:26px;height:26px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-size:13px;font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
-  .step h3{font-size:15px;margin-bottom:6px}
-  .step p{color:var(--muted);font-size:13.5px}
+  /* VIDEOS */
+  .videos-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+  .vcard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+  .vcard:hover{transform:translateY(-4px);border-color:var(--pink)}
+  .vthumb{position:relative;height:150px;display:flex;align-items:center;justify-content:center;font-size:3.4rem}
+  .vthumb .play{position:absolute;left:12px;bottom:12px;width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;color:#fff;font-size:.8rem}
+  .vt1{background:linear-gradient(135deg,#312e81,#7c3aed)}
+  .vt2{background:linear-gradient(135deg,#0e7490,#22d3ee)}
+  .vt3{background:linear-gradient(135deg,#166534,#4ade80)}
+  .vt4{background:linear-gradient(135deg,#9d174d,#fb7185)}
+  .vbody{padding:18px 20px 22px}
+  .vbody h3{font-size:1.02rem;margin-bottom:6px}
+  .vbody p{color:var(--muted);font-size:.85rem;margin-bottom:12px}
+  .vbody a{font-weight:700;font-size:.85rem}
 
-  /* contact */
-  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:34px;text-align:center;margin-top:30px}
-  .contact-card a{color:var(--accent2)}
+  /* FLOW */
+  .flow{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .step{position:relative}
+  .step .num{position:absolute;top:-14px;left:22px;background:linear-gradient(90deg,var(--purple),var(--pink));color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+  .step{padding-top:30px}
 
-  footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--faint);font-size:13.5px}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  footer a{color:var(--muted);text-decoration:none;margin-left:18px}
-  footer a:hover{color:#fff}
+  /* ABOUT STRIP */
+  .about-strip{display:grid;grid-template-columns:1.2fr 2fr;gap:32px;background:linear-gradient(135deg,rgba(139,92,246,.14),rgba(34,211,238,.08));border:1px solid var(--line);border-radius:22px;padding:34px}
+  .about-strip .feat{display:flex;flex-direction:column;gap:18px}
+  .feat-item{display:flex;gap:14px;align-items:flex-start}
+  .feat-item .fi{width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+  .feat-item h3{font-size:.95rem;letter-spacing:.08em}
+  .feat-item p{color:var(--muted);font-size:.85rem}
+
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 32px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:36px}
+  .foot-grid h3{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+  .foot-grid ul{list-style:none}
+  .foot-grid li{margin-bottom:9px}
+  .foot-grid a{color:var(--text);font-size:.92rem}
+  .foot-grid a:hover{color:var(--purple2)}
+  .foot-brand p{color:var(--muted);font-size:.88rem;margin-top:10px;max-width:22rem}
+  .foot-bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.82rem}
+  .foot-social{display:flex;gap:12px}
+  .foot-social a{width:38px;height:38px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+  .foot-social a:hover{border-color:var(--purple);text-decoration:none}
+
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{min-height:280px;margin-top:8px}
+    .g4,.g3{grid-template-columns:repeat(2,1fr)}
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .stat{border-left:none;border-top:1px solid var(--line)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .about-strip{grid-template-columns:1fr}
+    .nav-links{display:none}
+  }
+  @media(max-width:560px){
+    .g4,.g3{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
+
 <nav>
-  <div class="wrap">
-    <a class="brand" href="/">Milk's Lab</a>
-    <a class="link" href="#about">About</a>
-    <a class="link" href="#product">The App</a>
-    <a class="link" href="#videos">Videos</a>
-    <a class="link" href="terms.html">Terms</a>
-    <a class="link" href="privacy.html">Privacy</a>
-    <a class="link btn-login" href="#" id="navLogin">Owner Login</a>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">
+      <span class="flask">🧪</span>
+      <span>Milk's Lab<small>LEARN · DISCOVER · GROW</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#top">Home</a>
+      <a href="#videos">Videos</a>
+      <a href="#about">About</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html/">Privacy</a>
+      <a class="btn btn-outline nav-cta" id="ttLoginBtn" href="#" onclick="ttAuthorize();return false;">Login with TikTok (Owner)</a>
+    </div>
   </div>
 </nav>
 
-<header>
-  <div class="wrap">
-    <div class="badge">🎬 Original educational content · <b>one owner, one channel</b></div>
-    <h1>Educational videos for kids,<br><span class="grad">made with care.</span></h1>
-    <p class="tagline">Milk's Lab produces original short and long-form lessons for young viewers — animals-as-numbers, early science, counting and curiosity — animated with AI assistance, scripted and approved by a human.</p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="https://www.youtube.com/@MilksLab" rel="noopener">Watch on YouTube</a>
-      <a class="btn btn-ghost" href="#" id="ttLoginBtn">Login with TikTok (Owner)</a>
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">⭐ Curious minds. Big discoveries.</span>
+      <h1>Fun Science.<br><span class="grad">Real Learning.</span></h1>
+      <p class="lead">Milk's Lab makes science simple, exciting, and kid-friendly — animals-as-numbers, early science, counting and curiosity — animated with AI assistance, scripted and approved by a human.</p>
+      <div class="actions">
+        <a class="btn btn-grad" href="#videos">Explore Videos →</a>
+        <a class="btn btn-outline" id="ttLoginBtnHero" href="#" onclick="ttAuthorize();return false;">Login with TikTok (Owner)</a>
+      </div>
+      <p class="fineprint">Owner-only TikTok Login Kit OAuth · redirects to milkshomeserver.com/callback.html · code exchanged server-side</p>
     </div>
-    <p class="hero-note">Owner-only TikTok Login Kit OAuth · redirects to milkshomeserver.com/callback.html · code exchanged server-side</p>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orb orb1"><span>🔬</span></div>
+      <div class="orb orb2"><span>🧪</span></div>
+      <div class="orb orb3"><span>🌍</span></div>
+      <div class="orb orb4"><span>🧠</span></div>
+      <span class="spark" style="top:6%;left:18%">✦</span>
+      <span class="spark" style="top:30%;right:4%;animation-delay:.8s">✦</span>
+      <span class="spark" style="bottom:8%;left:38%;animation-delay:1.4s">✦</span>
+    </div>
   </div>
 </header>
 
 <div class="stats">
-  <div class="wrap">
-    <div class="stat"><div class="n">100%</div><div class="l">Original content</div></div>
-    <div class="stat"><div class="n">1</div><div class="l">Owner &amp; creator</div></div>
-    <div class="stat"><div class="n">0</div><div class="l">Scraped or third-party uploads</div></div>
-    <div class="stat"><div class="n">AI-assisted</div><div class="l">Human-approved scripts</div></div>
+  <div class="wrap stats-grid">
+    <div class="stat"><b>100%</b><span>Original content</span></div>
+    <div class="stat"><b>1</b><span>Owner &amp; creator</span></div>
+    <div class="stat"><b>0</b><span>Scraped or third-party uploads</span></div>
+    <div class="stat"><b>AI-assisted</b><span>Human-approved scripts</span></div>
   </div>
 </div>
 
+<section id="follow">
+  <div class="wrap">
+    <div class="follow-head"><div class="rule"></div><h2>Follow Milk's Lab</h2><div class="rule"></div></div>
+    <div class="grid g4">
+      <div class="card social">
+        <div class="badge tt-badge">🎵</div>
+        <div><h3>TIKTOK</h3><p>@MilksLab</p><a class="btn btn-outline" href="https://www.tiktok.com/@MilksLab" target="_blank" rel="noopener">Follow →</a></div>
+      </div>
+      <div class="card social">
+        <div class="badge yt-badge">▶</div>
+        <div><h3>YOUTUBE</h3><p>@MilksLab</p><a class="btn btn-outline" href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener">Subscribe →</a></div>
+      </div>
+      <div class="card social">
+        <div class="badge" style="background:linear-gradient(135deg,#1877f2,#0a3d91)">📘</div>
+        <div><h3>FACEBOOK</h3><p>@MilksLab</p><a class="btn btn-outline" href="https://www.facebook.com/MilksLab" target="_blank" rel="noopener">Follow →</a></div>
+      </div>
+      <div class="card social">
+        <div class="badge" style="background:linear-gradient(135deg,#f9ce34,#ee2a7b,#6228d7)">📸</div>
+        <div><h3>INSTAGRAM</h3><p>@milkslab</p><a class="btn btn-outline" href="https://www.instagram.com/milkslab" target="_blank" rel="noopener">Follow →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="videos" style="padding-top:0">
+  <div class="wrap">
+    <div class="videos-head">
+      <div>
+        <div class="kicker">Watch · Learn · Understand</div>
+        <h2 class="title">Short &amp; Sweet Science</h2>
+        <p class="sub" style="margin-bottom:0">In just a few minutes. New lessons land on the YouTube channel first, then TikTok.</p>
+      </div>
+      <a class="btn btn-grad" href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener">View all videos →</a>
+    </div>
+    <div class="grid g4">
+      <a class="vcard" href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener">
+        <div class="vthumb vt1">🦕<span class="play">▶</span></div>
+        <div class="vbody"><h3>Animals as Numbers</h3><p>Count along with friendly creatures — one dinosaur at a time.</p><span>Watch on YouTube →</span></div>
+      </a>
+      <a class="vcard" href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener">
+        <div class="vthumb vt2">💧<span class="play">▶</span></div>
+        <div class="vbody"><h3>Early Science Explorers</h3><p>Water, weather and the world around us — explained for kids.</p><span>Watch on YouTube →</span></div>
+      </a>
+      <a class="vcard" href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener">
+        <div class="vthumb vt3">🌱<span class="play">▶</span></div>
+        <div class="vbody"><h3>Counting &amp; Curiosity</h3><p>Numbers hidden in nature, ready to be discovered.</p><span>Watch on YouTube →</span></div>
+      </a>
+      <a class="vcard" href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener">
+        <div class="vthumb vt4">🧠<span class="play">▶</span></div>
+        <div class="vbody"><h3>How Your Brain Works</h3><p>A fun intro to thoughts, memories, and more!</p><span>Watch on YouTube →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="app">
+  <div class="wrap">
+    <div class="kicker">The TikTok app</div>
+    <h2 class="title">End-to-end owner flow</h2>
+    <p class="sub">The TikTok application is used solely by its owner to publish the owner's own videos to the owner's own account. No other users' data is collected or shared.</p>
+    <div class="grid g4">
+      <div class="card step"><span class="num">1</span><h3>Authorize</h3><p>Owner signs in with TikTok Login Kit (OAuth web flow on this site).</p></div>
+      <div class="card step"><span class="num">2</span><h3>Callback</h3><p>TikTok redirects to milkshomeserver.com/callback.html with a single-use authorization code.</p></div>
+      <div class="card step"><span class="num">3</span><h3>Exchange</h3><p>The private backend exchanges the code for access + refresh tokens, stored server-side.</p></div>
+      <div class="card step"><span class="num">4</span><h3>Publish</h3><p>The Content Posting API publishes owner-produced videos to the owner's own TikTok account.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="about">
   <div class="wrap">
-    <div class="eyebrow">About</div>
-    <h2>What is Milk's Lab?</h2>
-    <p class="lead">A one-owner educational content studio for kids. Every video is original work: scripted, animated and narrated by the owner using an AI-assisted pipeline (n8n automation + AI animation), then published to YouTube, TikTok and short-form platforms. No scraped content, no third-party uploads — the owner writes, produces and owns everything published under this name.</p>
-  </div>
-</section>
-
-<section id="product" style="background:linear-gradient(180deg,transparent,rgba(124,92,255,.04),transparent)">
-  <div class="wrap">
-    <div class="eyebrow">The TikTok app</div>
-    <h2>Built for a single creator</h2>
-    <p class="lead">The TikTok application is used solely by its owner, to publish the owner's own videos to the owner's own account (<a href="https://www.tiktok.com/@MilksLab" style="color:var(--accent2)">@MilksLab</a>). No other users' data is collected or shared.</p>
-    <div class="grid">
-      <div class="card"><div class="ico">🔐</div><h3>Owner-only publishing</h3><p>TikTok Login Kit OAuth confirms the owner's identity. No public sign-up, no user database, no data sharing with third parties.</p></div>
-      <div class="card"><div class="ico">🎓</div><h3>Kids education content</h3><p>Short-form and long-form lessons: animals-as-numbers, early science, counting and curiosity — presented in a friendly anime style kids enjoy.</p></div>
-      <div class="card"><div class="ico">🤝</div><h3>AI-assisted, human-owned</h3><p>Animation and voice are AI-assisted; scripts, curation and final approval are human. Content is suitable for young audiences.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="flow">
-  <div class="wrap">
-    <div class="eyebrow">How the app works</div>
-    <h2>End-to-end owner flow</h2>
-    <div class="flow">
-      <div class="step"><span class="num">1</span><h3>Authorize</h3><p>Owner signs in with TikTok Login Kit (OAuth web flow) on this site.</p></div>
-      <div class="step"><span class="num">2</span><h3>Callback</h3><p>TikTok redirects to milkshomeserver.com/callback.html with a single-use authorization code.</p></div>
-      <div class="step"><span class="num">3</span><h3>Exchange</h3><p>The private backend exchanges the code for access + refresh tokens, stored server-side.</p></div>
-      <div class="step"><span class="num">4</span><h3>Publish</h3><p>The Content Posting API publishes owner-produced videos to the owner's own TikTok account.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="videos">
-  <div class="wrap">
-    <div class="eyebrow">Sample</div>
-    <h2>Watch a sample video</h2>
-    <p class="lead">A sample educational short from the Milk's Lab channel.</p>
-    <div class="video-frame">
-      <iframe src="https://www.youtube.com/embed/KpZZgAjKME4" title="Milk's Lab sample video" loading="lazy" allowfullscreen></iframe>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <div class="contact-card">
-      <div class="eyebrow">Contact</div>
-      <h2>Questions about the app?</h2>
-      <p class="lead" style="margin:0 auto">Content, legal documents or the TikTok application: <a href="mailto:davidmilkov@gmail.com">davidmilkov@gmail.com</a></p>
+    <div class="about-strip">
+      <div>
+        <div class="kicker">About Milk's Lab</div>
+        <h2 class="title" style="margin-bottom:14px">Original content.<br>AI-assisted creativity.<br>Kid-approved curiosity.</h2>
+        <p class="sub" style="margin-bottom:0">Every video is original work — scripted, animated and narrated by the owner using an AI-assisted pipeline. No scraped content, no third-party uploads.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-item"><div class="fi">🎬</div><div><h3>100% ORIGINAL CONTENT</h3><p>Fresh ideas, never copied. The owner writes, produces and owns everything published under this name.</p></div></div>
+        <div class="feat-item"><div class="fi">🤖</div><div><h3>AI-ASSISTED PRODUCTION</h3><p>Smarter tools, better stories — with human creativity and final approval at every step.</p></div></div>
+        <div class="feat-item"><div class="fi">🛡️</div><div><h3>KID-FRIENDLY &amp; SAFE</h3><p>Safe, positive, and fun for young minds. Content is suitable for young audiences.</p></div></div>
+      </div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div>© 2026 Milk's Lab · Original educational content for kids</div>
-    <div>
-      <a href="terms.html">Terms of Service</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="https://www.youtube.com/@MilksLab">YouTube</a>
-      <a href="https://www.tiktok.com/@MilksLab">TikTok</a>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top"><span class="flask">🧪</span><span>Milk's Lab<small>LEARN · DISCOVER · GROW</small></span></a>
+        <p>Making science fun for the next generation of curious minds.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#" onclick="ttAutho…alse;">TikTok owner login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="privacy.html/">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Find us</h3>
+        <ul>
+          <li><a href="https://www.tiktok.com/@MilksLab" target="_blank" rel="noopener">TikTok — @MilksLab</a></li>
+          <li><a href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener">YouTube — @MilksLab</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Milk's Lab. All rights reserved. One owner, one channel.</span>
+      <div class="foot-social">
+        <a href="https://www.facebook.com/MilksLab" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">📘</a>
+        <a href="https://www.instagram.com/milkslab" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">📸</a>
+        <a href="https://www.youtube.com/@MilksLab" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">▶️</a>
+        <a href="https://www.tiktok.com/@MilksLab" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">🎵</a>
+      </div>
     </div>
   </div>
 </footer>
 
 <script>
+// TikTok Login Kit OAuth - owner-only. client_key is public by design (it ships in the authorize URL).
 (function(){
-  var CLIENT_KEY = 'aw67z7…c8e90';
+  var CLIENT_KEY = 'aw67z7lcc16q8e90';
   var REDIRECT = 'https://milkshomeserver.com/callback.html';
-  var SCOPES = 'user.info.basic';
-  function startLogin(e){
-    if(e) e.preventDefault();
-    var state = Array.from(crypto.getRandomValues(new Uint8Array(16))).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
-    try { sessionStorage.setItem('tt_oauth_state', state); } catch(err) {}
-    var q = new URLSearchParams({
+  window.ttAuthorize = function(){
+    var state = Array.from(crypto.getRandomValues(new Uint8Array(16))).map(function(b){return ('0'+b.toString(16)).slice(-2)}).join('');
+    try{ sessionStorage.setItem('tt_oauth_state', state); }catch(e){}
+    var p = new URLSearchParams({
       client_key: CLIENT_KEY,
-      scope: SCOPES,
+      scope: 'user.info.basic',
       response_type: 'code',
       redirect_uri: REDIRECT,
-      state: state,
-      max_result_card: '2'
+      state: state
     });
-    location.href = 'https://www.tiktok.com/v2/auth/authorize/?' + q.toString();
-  }
-  var b = document.getElementById('ttLoginBtn'); if(b) b.addEventListener('click', startLogin);
-  var n = document.getElementById('navLogin'); if(n) n.addEventListener('click', startLogin);
+    window.location.href = 'https://www.tiktok.com/v2/auth/authorize/?' + p.toString();
+  };
 })();
 </script>
 </body>
