@@ -1,11 +1,83 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8"><title>Milk's Lab — Legal</title>
-<style>body{font-family:system-ui,sans-serif;max-width:600px;margin:60px auto;padding:0 20px;line-height:1.6}</style></head>
-<body><h1>Milk's Lab</h1>
-<p>Legal documents for the Milk's Lab TikTok application.</p>
-<ul>
-<li><a href="terms.html">Terms of Service</a></li>
-<li><a href="privacy.html">Privacy Policy</a></li>
-</ul>
-<p>Contact: davidmilkov@gmail.com</p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milk's Lab</title>
+<meta name="description" content="Milk's Lab — educational short videos for kids, produced with AI animation. Learning animals, numbers and science for young viewers.">
+<style>
+  :root{--ink:#1b1b1f;--accent:#7c5cff;--accent2:#00c2a8;--bg:#0e0e13;--card:#17171e;--muted:#a0a0b0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);color:#e8e8f0;line-height:1.6}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{padding:64px 0 40px;text-align:center;background:radial-gradient(800px 400px at 50% -100px,rgba(124,92,255,.25),transparent)}
+  .logo{font-size:44px;font-weight:800;letter-spacing:-1px}
+  .logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{color:var(--muted);font-size:18px;margin-top:10px}
+  .cta{display:inline-block;margin-top:24px;padding:12px 28px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-weight:700;text-decoration:none}
+  section{padding:40px 0}
+  h2{font-size:24px;margin-bottom:16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid #26262f;border-radius:14px;padding:20px}
+  .card h3{font-size:17px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .video{aspect-ratio:16/9;width:100%;border:0;border-radius:14px;margin-top:8px}
+  footer{border-top:1px solid #26262f;padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+  footer a{color:var(--muted)}
+  nav{display:flex;gap:18px;justify-content:center;padding:14px 0;border-bottom:1px solid #26262f;position:sticky;top:0;background:rgba(14,14,19,.9);backdrop-filter:blur(6px)}
+  nav a{color:#c9c9d9;text-decoration:none;font-size:14px}
+  nav a:hover{color:#fff}
+</style>
+</head>
+<body>
+<nav class="wrap">
+  <a href="#about">About</a>
+  <a href="#product">The App</a>
+  <a href="#videos">Videos</a>
+  <a href="terms.html">Terms</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="#contact">Contact</a>
+</nav>
+<header>
+  <div class="wrap">
+    <div class="logo"><span>Milk's Lab</span></div>
+    <p class="tagline">Educational videos for kids — animated with AI, produced with care.</p>
+    <a class="cta" href="https://www.youtube.com/@MilksLab" rel="noopener">Watch on YouTube</a>
+  </div>
+</header>
+<section id="about">
+  <div class="wrap">
+    <h2>What is Milk's Lab?</h2>
+    <p style="color:var(--muted);max-width:700px">Milk's Lab is a one-owner educational content studio for kids. Every video is original work: scripted, animated and narrated by the owner using an AI-assisted pipeline (n8n automation + Higgsfield animation), then published to YouTube, TikTok and short-form platforms. No scraped content, no third-party uploads — the owner writes, produces and owns everything published under this name.</p>
+  </div>
+</section>
+<section id="product">
+  <div class="wrap">
+    <h2>The TikTok app</h2>
+    <div class="grid">
+      <div class="card"><h3>Owner-only publishing</h3><p>The TikTok application is used solely by its owner to publish the owner's own videos to the owner's own account (@MilksLab). No other users' data is collected or shared.</p></div>
+      <div class="card"><h3>Kids education content</h3><p>Short-form and long-form lessons: animals-as-numbers, early science, counting and curiosity — presented in a friendly anime style kids enjoy.</p></div>
+      <div class="card"><h3>AI-assisted, human-owned</h3><p>Animation and voice are AI-assisted; scripts, curation and final approval are human. Content is suitable for young audiences.</p></div>
+    </div>
+  </div>
+</section>
+<section id="videos">
+  <div class="wrap">
+    <h2>Sample video</h2>
+    <iframe class="video" src="https://www.youtube.com/embed/KpZZgAjKME4" title="Milk's Lab sample video" loading="lazy" allowfullscreen></iframe>
+    <p style="color:var(--muted);font-size:14px;margin-top:8px">A sample educational short from the Milk's Lab channel.</p>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p style="color:var(--muted)">Questions about the app, content or legal documents: <a href="mailto:davidmilkov@gmail.com" style="color:#c9c9d9">davidmilkov@gmail.com</a></p>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <p>© 2026 Milk's Lab · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+</body>
+</html>
