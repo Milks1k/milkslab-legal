@@ -37,12 +37,15 @@
   <a href="terms.html">Terms</a>
   <a href="privacy.html">Privacy</a>
   <a href="#contact">Contact</a>
+  <a href="#" id="navLogin" style="color:#9fe8dc">Owner Login</a>
 </nav>
 <header>
   <div class="wrap">
     <div class="logo"><span>Milk's Lab</span></div>
     <p class="tagline">Educational videos for kids — animated with AI, produced with care.</p>
     <a class="cta" href="https://www.youtube.com/@MilksLab" rel="noopener">Watch on YouTube</a>
+    <a class="cta" href="#" id="ttLoginBtn" style="margin-left:12px">Login with TikTok (Owner)</a>
+    <p class="muted" style="margin-top:14px;font-size:13px">Owner-only TikTok Login Kit OAuth. Starts TikTok's official authorization screen; the redirect returns to milkshomeserver.com/callback.html and the code is exchanged server-side.</p>
   </div>
 </header>
 <section id="about">
@@ -79,5 +82,28 @@
     <p>© 2026 Milk's Lab · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
+<script>
+(function(){
+  var CLIENT_KEY = 'aw67z7…c8e90';
+  var REDIRECT = 'https://milkshomeserver.com/callback.html';
+  var SCOPES = 'user.info.basic';
+  function startLogin(e){
+    if(e) e.preventDefault();
+    var state = Array.from(crypto.getRandomValues(new Uint8Array(16))).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+    try { sessionStorage.setItem('tt_oauth_state', state); } catch(err) {}
+    var q = new URLSearchParams({
+      client_key: CLIENT_KEY,
+      scope: SCOPES,
+      response_type: 'code',
+      redirect_uri: REDIRECT,
+      state: state,
+      max_result_card: '2'
+    });
+    location.href = 'https://www.tiktok.com/v2/auth/authorize/?' + q.toString();
+  }
+  var b = document.getElementById('ttLoginBtn'); if(b) b.addEventListener('click', startLogin);
+  var n = document.getElementById('navLogin'); if(n) n.addEventListener('click', startLogin);
+})();
+</script>
 </body>
 </html>
